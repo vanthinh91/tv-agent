@@ -1,0 +1,80 @@
+
+{
+  "schemaVersion": 1,
+  "profileId": "replace-with-profile-id",
+  "profileVersion": "1.0.0",
+  "device": {
+    "brand": "REPLACE_BRAND",
+    "manufacturer": "REPLACE_MANUFACTURER",
+    "platform": "Android TV",
+    "androidVersion": 9,
+    "supportedModels": [
+      "REPLACE_MODEL"
+    ]
+  },
+  "control": {
+    "navigation": {
+      "adapter": "accessibility",
+      "enabled": true,
+      "directions": [
+        "UP",
+        "DOWN",
+        "LEFT",
+        "RIGHT"
+      ]
+    },
+    "select": {
+      "adapter": "accessibility_click",
+      "enabled": true
+    },
+    "back": {
+      "adapter": "android_keyevent",
+      "keyCode": 4,
+      "enabled": true
+    },
+    "home": {
+      "adapter": "android_keyevent",
+      "keyCode": 3,
+      "enabled": true
+    },
+    "volumeUp": {
+      "adapter": "android_keyevent",
+      "keyCode": 24,
+      "enabled": true
+    },
+    "volumeDown": {
+      "adapter": "android_keyevent",
+      "keyCode": 25,
+      "enabled": true
+    },
+    "mute": {
+      "adapter": "android_keyevent",
+      "keyCode": 164,
+      "enabled": true
+    },
+    "scroll": {
+      "adapter": "accessibility_scroll",
+      "enabled": true
+    },
+    "textInput": {
+      "adapter": "accessibility_text",
+      "enabled": false
+    }
+  },
+  "features": {
+    "navigation": true,
+    "volume": true,
+    "home": true,
+    "back": true,
+    "mute": true,
+    "scroll": true,
+    "textInput": false,
+    "appLaunch": false,
+    "voiceRemote": false
+  },
+  "runtime": {
+    "requireAccessibility": true,
+    "requireFirebase": true,
+    "allowCommandsBeforeConfig": false
+  }
+}
