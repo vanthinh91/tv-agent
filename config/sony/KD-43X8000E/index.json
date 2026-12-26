@@ -1,29 +1,19 @@
 
 {
   "schemaVersion": 1,
-  "configVersion": "3.1.0",
   "profiles": [
     {
-      "id": "sony-android-tv-8",
-      "brand": "Sony",
       "manufacturer": "Sony",
-      "platform": "Android TV",
-      "androidVersion": {
-        "min": 8,
-        "max": 8
-      },
-      "modelPatterns": [
-        "KD-*",
-        "KDL-*",
-        "XBR-*"
+      "modelAliases": [
+        "BRAVIA 4K GB",
+        "BRAVIA 4K GB ATV3",
+        "KD-43X8000E",
+        "ATV3"
       ],
+      "matchAnyModel": false,
+      "androidMajor": 8,
       "file": "sony-android-tv-8.json",
-      "enabled": true
+      "status": "active"
     }
-  ],
-  "settings": {
-    "configRequired": true,
-    "allowFallback": false,
-    "retryIntervalSeconds": 300
-  }
+  ]
 }
