@@ -2,79 +2,66 @@
 {
   "schemaVersion": 1,
   "profileId": "sony-android-tv-8",
-  "profileVersion": "1.0.0",
-  "device": {
-    "brand": "Sony",
-    "manufacturer": "Sony",
-    "platform": "Android TV",
-    "androidVersion": 8,
-    "supportedModels": [
-      "KD-43X8000E"
-    ]
-  },
-  "control": {
-    "navigation": {
-      "adapter": "accessibility",
-      "enabled": true,
-      "directions": [
-        "UP",
-        "DOWN",
-        "LEFT",
-        "RIGHT"
-      ]
+  "manufacturer": "Sony",
+  "model": "BRAVIA 4K GB",
+  "androidVersion": "8.0.0",
+  "commands": {
+    "HOME": {
+      "method": "accessibility_global_action",
+      "action": "GLOBAL_ACTION_HOME"
     },
-    "select": {
-      "adapter": "accessibility_click",
-      "enabled": true
+    "BACK": {
+      "method": "accessibility_global_action",
+      "action": "GLOBAL_ACTION_BACK"
     },
-    "back": {
-      "adapter": "android_keyevent",
-      "keyCode": 4,
-      "enabled": true
+    "VOLUME_UP": {
+      "method": "audio_manager",
+      "stream": "music",
+      "direction": "raise"
     },
-    "home": {
-      "adapter": "android_keyevent",
-      "keyCode": 3,
-      "enabled": true
+    "VOLUME_DOWN": {
+      "method": "audio_manager",
+      "stream": "music",
+      "direction": "lower"
     },
-    "volumeUp": {
-      "adapter": "android_keyevent",
-      "keyCode": 24,
-      "enabled": true
+    "VOLUME_MUTE": {
+      "method": "audio_manager",
+      "stream": "music",
+      "direction": "toggle_mute"
     },
-    "volumeDown": {
-      "adapter": "android_keyevent",
-      "keyCode": 25,
-      "enabled": true
+    "LAUNCH_APP": {
+      "method": "package_manager_launch_intent"
     },
-    "mute": {
-      "adapter": "android_keyevent",
-      "keyCode": 164,
-      "enabled": true
+    "TEXT": {
+      "method": "accessibility_set_text_focused_node"
     },
-    "scroll": {
-      "adapter": "accessibility_scroll",
-      "enabled": true
+    "CLICK_FOCUSED": {
+      "method": "accessibility_click_focused_node"
     },
-    "textInput": {
-      "adapter": "accessibility_text",
-      "enabled": true
+    "DPAD_UP": {
+      "method": "accessibility_navigation_v2",
+      "direction": "up"
+    },
+    "DPAD_DOWN": {
+      "method": "accessibility_navigation_v2",
+      "direction": "down"
+    },
+    "DPAD_LEFT": {
+      "method": "accessibility_navigation_v2",
+      "direction": "left"
+    },
+    "DPAD_RIGHT": {
+      "method": "accessibility_navigation_v2",
+      "direction": "right"
+    },
+    "DPAD_CENTER": {
+      "method": "accessibility_click_focused_node"
+    },
+    "OK": {
+      "method": "accessibility_click_focused_node"
+    },
+    "PING": {
+      "method": "ping"
     }
-  },
-  "features": {
-    "navigation": true,
-    "volume": true,
-    "home": true,
-    "back": true,
-    "mute": true,
-    "scroll": true,
-    "textInput": true,
-    "appLaunch": false,
-    "voiceRemote": false
-  },
-  "runtime": {
-    "requireAccessibility": true,
-    "requireFirebase": true,
-    "allowCommandsBeforeConfig": false
   }
 }
